@@ -1,0 +1,91 @@
+skill,category
+Python,Programming
+Java,Programming
+JavaScript,Programming
+C++,Programming
+C#,Programming
+R,Programming
+Go,Programming
+Rust,Programming
+TypeScript,Programming
+Ruby,Programming
+PHP,Programming
+Swift,Programming
+Kotlin,Programming
+Scala,Programming
+HTML,Web Development
+CSS,Web Development
+React,Web Development
+Angular,Web Development
+Vue.js,Web Development
+Node.js,Web Development
+Django,Web Development
+Flask,Web Development
+FastAPI,Web Development
+Express.js,Web Development
+Spring Boot,Web Development
+Machine Learning,Data Science
+Deep Learning,Data Science
+NLP,Data Science
+Computer Vision,Data Science
+TensorFlow,Data Science
+PyTorch,Data Science
+scikit-learn,Data Science
+Keras,Data Science
+Pandas,Data Science
+NumPy,Data Science
+Matplotlib,Data Science
+Seaborn,Data Science
+Data Analysis,Data Science
+Statistical Modeling,Data Science
+Neural Networks,Data Science
+CNN,Data Science
+RNN,Data Science
+Transformers,Data Science
+BERT,Data Science
+GPT,Data Science
+SQL,Database
+PostgreSQL,Database
+MySQL,Database
+MongoDB,Database
+Redis,Database
+Cassandra,Database
+DynamoDB,Database
+Oracle,Database
+SQLite,Database
+AWS,Cloud/DevOps
+Azure,Cloud/DevOps
+GCP,Cloud/DevOps
+Docker,Cloud/DevOps
+Kubernetes,Cloud/DevOps
+Jenkins,Cloud/DevOps
+CI/CD,Cloud/DevOps
+Git,Cloud/DevOps
+GitHub,Cloud/DevOps
+GitLab,Cloud/DevOps
+Linux,Cloud/DevOps
+Terraform,Cloud/DevOps
+Hadoop,Big Data
+Spark,Big Data
+Kafka,Big Data
+Airflow,Big Data
+Hive,Big Data
+MapReduce,Big Data
+Excel,Tools
+Tableau,Tools
+Power BI,Tools
+Jupyter,Tools
+VS Code,Tools
+IntelliJ,Tools
+Postman,Tools
+Jira,Tools
+Confluence,Tools
+Communication,Soft Skills
+Leadership,Soft Skills
+Problem Solving,Soft Skills
+Team Collaboration,Soft Skills
+Project Management,Soft Skills
+Agile,Soft Skills
+Scrum,Soft Skills
+Critical Thinking,Soft Skills
+Time Management,Soft Skills

@@ -1,0 +1,138 @@
+JOHN DOE
+Email: john.doe@email.com | Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/johndoe | GitHub: github.com/johndoe
+
+================================================================================
+PROFESSIONAL SUMMARY
+================================================================================
+
+Data Scientist with 3+ years of experience building machine learning models and 
+data pipelines. Expertise in Python, statistical modeling, and deep learning. 
+Passionate about using AI to solve real-world business problems.
+
+================================================================================
+TECHNICAL SKILLS
+================================================================================
+
+Programming Languages:
+- Python (Expert), SQL (Advanced), R (Intermediate), Java (Basic)
+
+Machine Learning & Data Science:
+- Machine Learning, Deep Learning, Natural Language Processing
+- TensorFlow, PyTorch, scikit-learn, Keras
+- pandas, NumPy, Matplotlib, Seaborn
+- Statistical Modeling, A/B Testing, Time Series Analysis
+
+Tools & Technologies:
+- Git, Docker, Kubernetes, AWS (S3, EC2, SageMaker)
+- Jupyter, VS Code, PyCharm
+- Tableau, Power BI, Excel (Advanced)
+- Linux, Bash Scripting, CI/CD
+
+Databases:
+- PostgreSQL, MySQL, MongoDB, Redis
+- Data Warehousing, ETL Pipelines
+
+================================================================================
+WORK EXPERIENCE
+================================================================================
+
+Data Scientist | Tech Innovation Corp
+San Francisco, CA | June 2022 - Present
+
+- Developed machine learning models for customer churn prediction, improving
+  retention by 15% and saving $2M annually
+- Built NLP-based sentiment analysis system processing 10K+ customer reviews daily
+- Created recommendation engine using collaborative filtering, increasing
+  user engagement by 25%
+- Implemented automated data pipelines using Apache Airflow and AWS
+- Mentored junior data scientists and conducted ML workshops
+
+Technologies: Python, TensorFlow, scikit-learn, AWS, PostgreSQL, Docker
+
+Machine Learning Engineer Intern | Analytics Solutions Inc
+New York, NY | May 2021 - August 2021
+
+- Developed computer vision model for product defect detection with 94% accuracy
+- Optimized existing ML models, reducing inference time by 40%
+- Created data visualization dashboards using Tableau and Python
+- Collaborated with cross-functional teams on data-driven initiatives
+
+Technologies: Python, PyTorch, OpenCV, Pandas, Tableau
+
+Data Analyst | Research Institute
+Boston, MA | June 2020 - May 2021
+
+- Analyzed large datasets using SQL and Python to identify business trends
+- Created automated reporting systems saving 20 hours per week
+- Performed statistical analysis and A/B testing for product features
+- Presented findings to stakeholders and executive leadership
+
+Technologies: Python, SQL, Excel, Statistics, Data Visualization
+
+================================================================================
+EDUCATION
+================================================================================
+
+Master of Science in Computer Science
+Stanford University | 2020 - 2022
+Focus: Machine Learning and Artificial Intelligence
+GPA: 3.9/4.0
+Relevant Courses: Deep Learning, NLP, Computer Vision, Statistical Learning
+
+Bachelor of Science in Mathematics
+UC Berkeley | 2016 - 2020
+Minor: Statistics
+GPA: 3.8/4.0
+Dean's List: All Semesters
+
+================================================================================
+PROJECTS
+================================================================================
+
+AI-Powered Resume Analyzer (2023)
+- Built NLP system to extract skills and recommend jobs from resumes
+- Used spaCy for named entity recognition and information extraction
+- Implemented recommendation algorithm with 85% accuracy
+- Technologies: Python, spaCy, scikit-learn, Streamlit
+
+Stock Price Prediction using LSTM (2022)
+- Developed deep learning model to predict stock prices
+- Achieved 92% directional accuracy on test data
+- Deployed as web application with real-time predictions
+- Technologies: Python, TensorFlow, Keras, Flask, AWS
+
+Customer Segmentation using Clustering (2021)
+- Applied K-Means and DBSCAN clustering on customer data
+- Identified 5 distinct customer segments for targeted marketing
+- Improved marketing ROI by 30%
+- Technologies: Python, scikit-learn, pandas, Matplotlib
+
+================================================================================
+CERTIFICATIONS
+================================================================================
+
+- Deep Learning Specialization - Coursera (2022)
+- AWS Certified Machine Learning - Specialty (2023)
+- TensorFlow Developer Certificate (2022)
+- Google Data Analytics Professional Certificate (2021)
+
+================================================================================
+PUBLICATIONS & TALKS
+================================================================================
+
+- "Deep Learning for Time Series Forecasting" - ML Conference 2023
+- "NLP in Production: Lessons Learned" - Data Science Summit 2022
+- Blog: "Understanding Transformers" - Medium (10K+ views)
+
+================================================================================
+ADDITIONAL INFORMATION
+================================================================================
+
+Languages: English (Native), Spanish (Conversational)
+Interests: Open Source Contribution, Kaggle Competitions (Master Tier)
+Volunteer: Mentor at Code.org, Teaching kids programming
+
+================================================================================
+
+References available upon request.
